@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a35">
+  <meta name="description" content="BIORITM — персональные циклы, наглядные графики и календарь классической модели биоритмов.">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon26.png">
+  <title>BIORITM — почувствуйте ритм своего дня</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 18% 18%,#324d7c 0,transparent 34%),radial-gradient(circle at 82% 78%,#493b78 0,transparent 35%),linear-gradient(135deg,#071326,#101a35 55%,#171b3b);color:#f5f7ff;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:hidden}
+    .slide{position:relative;width:min(1160px,100%);min-height:660px;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:26px;padding:clamp(28px,6vw,76px);border:1px solid #a9c8ff35;border-radius:32px;background:linear-gradient(135deg,#ffffff12,#ffffff06);box-shadow:0 32px 100px #0008;backdrop-filter:blur(18px);overflow:hidden}
+    .slide:before,.slide:after{content:"";position:absolute;border-radius:50%;pointer-events:none;filter:blur(2px)}
+    .slide:before{width:360px;height:360px;right:-140px;top:-180px;background:#68b7ff18}
+    .slide:after{width:300px;height:300px;left:-150px;bottom:-180px;background:#b49aff18}
+    .copy{position:relative;z-index:1}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:#a9c9ff;font-size:12px;font-weight:800;letter-spacing:4px;text-transform:uppercase}
+    .eyebrow:before{content:"";width:34px;height:1px;background:#8ec5fc}
+    h1{font-size:clamp(54px,7vw,88px);line-height:.92;letter-spacing:-4px;margin:26px 0 20px;font-weight:850}
+    h1 span{display:block;background:linear-gradient(100deg,#ffb5bd,#b9a7ff 48%,#8ed8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:530px;color:#d6e2f7;font-size:clamp(18px,2.1vw,23px);line-height:1.55;margin:0}
+    .features{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 34px}
+    .features span{padding:10px 14px;border:1px solid #b9d1ff38;border-radius:30px;background:#ffffff0b;color:#e3ecff;font-size:13px}
+    .cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 28px;border-radius:18px;background:linear-gradient(110deg,#ffabb8,#c4b1ff 52%,#91d5ff);color:#101a35;text-decoration:none;font-weight:850;letter-spacing:.5px;box-shadow:0 12px 34px #8ec5fc35;transition:transform .2s,box-shadow .2s}
+    .cta:hover{transform:translateY(-3px);box-shadow:0 18px 42px #8ec5fc55}
+    .visual{position:relative;z-index:1;width:100%;max-width:500px;justify-self:center;filter:drop-shadow(0 24px 42px #0006)}
+    .visual svg{display:block;width:100%;height:auto}
+    .note{max-width:500px;margin-top:18px;color:#aabbd8;font-size:11px;line-height:1.5}
+    footer{grid-column:1/-1;position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;border-top:1px solid #b9d1ff2c;padding-top:20px;margin-top:8px;color:#aabbd8;font-size:13px}
+    footer a{color:#c6d9ff;text-decoration:none}
+    @media(max-width:760px){body{padding:12px}.slide{grid-template-columns:1fr;text-align:center;gap:12px;min-height:0;padding:34px 22px}.visual{grid-row:1;max-width:310px}.eyebrow{justify-content:center;font-size:10px;letter-spacing:3px}.eyebrow:before{display:none}h1{font-size:clamp(52px,15vw,76px);letter-spacing:-2px;margin:18px 0}.lead{margin:auto}.features{justify-content:center;margin:24px 0}.cta{width:100%;max-width:340px}.note{margin:16px auto 0}footer{justify-content:center;text-align:center;line-height:1.6}}
+    @media(prefers-reduced-motion:reduce){.cta{transition:none}}
+  </style>
+</head>
+<body>
+  <main class="slide">
+    <section class="copy">
+      <div class="eyebrow">Персональные циклы и графики</div>
+      <h1>BIORITM<span>В своём ритме</span></h1>
+      <p class="lead">Посмотрите на классическую модель биоритмов по-новому. Персональный календарь и наглядные графики помогут исследовать физический, эмоциональный и интеллектуальный циклы.</p>
+      <div class="features">
+        <span>🔴 Физический цикл · 23 дня</span>
+        <span>🔵 Эмоциональный · 28 дней</span>
+        <span>🟢 Интеллектуальный · 33 дня</span>
+        <span>📅 Календарь и прогноз</span>
+      </div>
+      <a class="cta" href="./index.html">ОТКРЫТЬ BIORITM <span aria-hidden="true">↗</span></a>
+      <p class="note">BIORITM — инструмент для знакомства с традиционной моделью биоритмов и самонаблюдения. Модель не имеет надёжного научного подтверждения и не предназначена для медицинских прогнозов.</p>
+    </section>
+    <div class="visual">
+      <svg viewBox="0 0 500 460" role="img" aria-label="Три цветных графика биоритмов на фоне светящихся кругов">
+        <defs>
+          <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20385d" stop-opacity=".95"/><stop offset="1" stop-color="#171d3d" stop-opacity=".8"/></linearGradient>
+          <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff9da9"/><stop offset="1" stop-color="#ff6f91"/></linearGradient>
+          <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8ec5fc"/><stop offset="1" stop-color="#6e9dff"/></linearGradient>
+          <linearGradient id="green" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#86e3c0"/><stop offset="1" stop-color="#46c9a0"/></linearGradient>
+          <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
+        <circle cx="250" cy="225" r="205" fill="#7faeff" opacity=".06"/>
+        <circle cx="250" cy="225" r="170" fill="none" stroke="#b8d2ff" stroke-opacity=".13" stroke-width="1"/>
+        <circle cx="250" cy="225" r="138" fill="none" stroke="#b8d2ff" stroke-opacity=".1" stroke-dasharray="3 9"/>
+        <rect x="28" y="58" width="444" height="340" rx="26" fill="url(#panel)" stroke="#b8d2ff" stroke-opacity=".25"/>
+        <g stroke="#c6d8ff" stroke-opacity=".14" stroke-width="1">
+          <path d="M58 132H442M58 202H442M58 272H442M58 342H442"/>
+          <path d="M58 92V362M154 92V362M250 92V362M346 92V362M442 92V362"/>
+        </g>
+        <path d="M58 202 C92 100 122 100 154 202 S216 304 250 202 S314 100 346 202 S410 304 442 202" fill="none" stroke="url(#red)" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+        <path d="M58 202 C90 270 122 270 154 202 S218 134 250 202 S314 270 346 202 S410 134 442 202" fill="none" stroke="url(#blue)" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+        <path d="M58 202 C90 145 122 145 154 202 S218 259 250 202 S314 145 346 202 S410 259 442 202" fill="none" stroke="url(#green)" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+        <path d="M58 202H442" stroke="#e5edff" stroke-opacity=".35" stroke-dasharray="5 7"/>
+        <g font-family="Arial,sans-serif" font-size="12" fill="#dbe7ff">
+          <text x="58" y="83">ПЕРСОНАЛЬНЫЕ ЦИКЛЫ</text>
+          <text x="58" y="382" opacity=".65">−</text><text x="442" y="382" text-anchor="end" opacity=".65">+</text>
+        </g>
+        <g font-family="Arial,sans-serif" font-size="13" font-weight="700">
+          <circle cx="104" cy="426" r="5" fill="#ff879e"/><text x="116" y="430" fill="#e5edff">Физический</text>
+          <circle cx="250" cy="426" r="5" fill="#83b8ff"/><text x="262" y="430" fill="#e5edff">Эмоциональный</text>
+          <circle cx="404" cy="426" r="5" fill="#70d9b2"/><text x="416" y="430" fill="#e5edff">Интеллект</text>
+        </g>
+      </svg>
+    </div>
+    <footer>
+      <span>Разработчик: <strong>Игорь Ефимов</strong></span>
+      <span><a href="https://t.me/IgEfR">Telegram: @IgEfR · предложения и сотрудничество</a></span>
+    </footer>
+  </main>
+</body>
+</html>
